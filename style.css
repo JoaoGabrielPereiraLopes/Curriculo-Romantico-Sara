@@ -1,0 +1,21 @@
+.monsieur-la-doulaise-regular {
+  font-family: "Monsieur La Doulaise", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.miss-fajardose-regular {
+  font-family: "Miss Fajardose", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.great-vibes-regular {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.papel {
+  background-image: url("./assets/Textura.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
